@@ -1,14 +1,15 @@
+set export
+
+default: hw
+
 HWDIR := "hardware"
 HWOUTDIR := "hardware/output"
 KICAD_CLI := "kicad-cli"
 
-default:
-  echo "noop"
-
 hw:
   kicad "{{HWDIR}}/sinthinator.kicad_pro"
 
-gerbers: clean gen-gerbers gen-drill zip-gerbers
+gerbers: clean bom gen-gerbers gen-drill zip-gerbers
 
 export: svg-schematic svg-pcb gerbers
 
@@ -32,7 +33,10 @@ svg-pcb:
   {{KICAD_CLI}} pcb export svg "{{HWDIR}}/sinthinator.kicad_pcb" --layers 'B.Cu' -o media/pcb-layer-b.svg
 
 bom:
-  {{KICAD_CLI}} sch export bom "{{HWDIR}}/sinthinator.kicad_sch" -o "{{HWOUTDIR}}/sinthinator-bom.csv"
+  {{KICAD_CLI}} sch export bom \
+    --labels 'Refs,Value,Manufacturing Part No,Qty,Footprint,Description,DNP' \
+    --fields 'Reference,Value,Manufacturing Part No,QUANTITY,Footprint,Description,DNP' \
+    "{{HWDIR}}/sinthinator.kicad_sch" -o "{{HWOUTDIR}}/sinthinator-bom.csv"
 
 @gen-gerbers:
   {{KICAD_CLI}} pcb export gerbers \

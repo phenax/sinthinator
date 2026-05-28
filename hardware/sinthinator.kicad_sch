@@ -642,6 +642,471 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:USB_C_Receptacle_PowerOnly_6P"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Value" "USB_C_Receptacle_PowerOnly_6P"
+				(at 0 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Footprint" ""
+				(at 3.81 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "USB Power-Only 6P Type-C Receptacle connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "usb universal serial bus type-C power-only charging-only 6P 6C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "USB*C*Receptacle*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "USB_C_Receptacle_PowerOnly_6P_0_0"
+				(rectangle
+					(start -0.254 -12.7)
+					(end 0.254 -11.684)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 7.874)
+					(end 9.144 7.366)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -4.826)
+					(end 9.144 -5.334)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -7.366)
+					(end 9.144 -7.874)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "USB_C_Receptacle_PowerOnly_6P_0_1"
+				(rectangle
+					(start -10.16 12.7)
+					(end 10.16 -12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -8.89 -1.27) (xy -8.89 6.35)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -7.62 -1.27)
+					(end -6.35 6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start -7.62 6.35)
+					(mid -6.985 6.9823)
+					(end -6.35 6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -7.62 6.35)
+					(mid -6.985 6.9823)
+					(end -6.35 6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start -8.89 6.35)
+					(mid -6.985 8.2467)
+					(end -5.08 6.35)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -5.08 -1.27)
+					(mid -6.985 -3.1667)
+					(end -8.89 -1.27)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -6.35 -1.27)
+					(mid -6.985 -1.9023)
+					(end -7.62 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -6.35 -1.27)
+					(mid -6.985 -1.9023)
+					(end -7.62 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 6.35) (xy -5.08 -1.27)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -2.54 3.683)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 6.858) (xy 0 9.398) (xy 1.27 6.858) (xy -1.27 6.858)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0.508) (xy 2.54 3.048) (xy 2.54 4.318)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.762) (xy -2.54 1.778) (xy -2.54 3.048)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.302) (xy 0 6.858)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -3.302)
+					(radius 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 1.905 4.318)
+					(end 3.175 5.588)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "USB_C_Receptacle_PowerOnly_6P_1_1"
+				(pin bidirectional line
+					(at 15.24 -5.08 180)
+					(length 5.08)
+					(name "CC1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 7.62 180)
+					(length 5.08)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -17.78 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -7.62 180)
+					(length 5.08)
+					(name "CC2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 7.62 180)
+					(length 5.08)
+					(hide yes)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -17.78 90)
+					(length 5.08)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -17.78 90)
+					(length 5.08)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "SH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R_Potentiometer"
 			(pin_names
 				(offset 1.016)
@@ -3139,635 +3604,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "PCM_SparkFun-Connector:USB_C_Receptacle"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at -10.16 12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "USB_C_Receptacle"
-				(at 19.05 12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify right)
-				)
-			)
-			(property "Footprint" "PCM_SparkFun-Connector:USB-C_16"
-				(at 0 -25.4 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
-				(at 0 -27.94 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "USB 2.0-only Type-C Receptacle connector"
-				(at 0 -33.02 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "PROD_ID" "CONN-14122"
-				(at 1.27 -30.48 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "SparkFun usb universal serial bus type-C USB2.0"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "USB*C*Receptacle*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "USB_C_Receptacle_0_0"
-				(rectangle
-					(start -0.254 -15.24)
-					(end 0.254 -14.224)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 10.16 9.144)
-					(end 9.144 8.636)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 10.16 0.254)
-					(end 9.144 -0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 10.16 -2.286)
-					(end 9.144 -2.794)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 10.16 -8.636)
-					(end 9.144 -9.144)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 10.16 -11.176)
-					(end 9.144 -11.684)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "USB_C_Receptacle_0_1"
-				(rectangle
-					(start -10.16 11.43)
-					(end 10.16 -15.24)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -8.89 -3.81) (xy -8.89 3.81)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -7.62 -3.81)
-					(end -6.35 3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(arc
-					(start -7.62 3.81)
-					(mid -6.985 4.4423)
-					(end -6.35 3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -7.62 3.81)
-					(mid -6.985 4.4423)
-					(end -6.35 3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(arc
-					(start -8.89 3.81)
-					(mid -6.985 5.7067)
-					(end -5.08 3.81)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -5.08 -3.81)
-					(mid -6.985 -5.7067)
-					(end -8.89 -3.81)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -6.35 -3.81)
-					(mid -6.985 -4.4423)
-					(end -7.62 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -6.35 -3.81)
-					(mid -6.985 -4.4423)
-					(end -7.62 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -5.08 3.81) (xy -5.08 -3.81)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -2.54 1.143)
-					(radius 0.635)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 4.318) (xy 0 6.858) (xy 1.27 4.318) (xy -1.27 4.318)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.032) (xy 2.54 0.508) (xy 2.54 1.778)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -3.302) (xy -2.54 -0.762) (xy -2.54 0.508)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -5.842) (xy 0 4.318)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 -5.842)
-					(radius 1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 1.905 1.778)
-					(end 3.175 3.048)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-			)
-			(symbol "USB_C_Receptacle_1_1"
-				(pin bidirectional line
-					(at 15.24 -8.89 180)
-					(length 5.08)
-					(name "CC1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 0 180)
-					(length 5.08)
-					(name "D+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -2.54 180)
-					(length 5.08)
-					(name "D-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 2.54 -15.24 90)
-					(length 5.08)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "A8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -11.43 180)
-					(length 5.08)
-					(name "CC2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 0 180)
-					(length 5.08)
-					(hide yes)
-					(name "D+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 15.24 -2.54 180)
-					(length 5.08)
-					(hide yes)
-					(name "D-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 3.81 -15.24 90)
-					(length 5.08)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "B8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -20.32 90)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at -5.08 -15.24 90)
-					(length 5.08)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "NC1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at -3.81 -15.24 90)
-					(length 5.08)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "NC2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at -2.54 -15.24 90)
-					(length 5.08)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "NC3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 -20.32 90)
-					(length 5.08)
-					(name "SHIELD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_out line
-					(at 15.24 8.89 180)
-					(length 5.08)
-					(name "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "VBUS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "PCM_SparkFun-PowerSymbol:3.3V"
 			(power global)
 			(pin_names
@@ -5978,6 +5814,12 @@
 		(uuid "f900fefc-c1ef-4516-9c96-0b0611c208b1")
 	)
 	(junction
+		(at 60.96 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "05ba37c0-b0ca-413d-8c95-493967c7c7ae")
+	)
+	(junction
 		(at 165.1 176.53)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6056,7 +5898,7 @@
 		(uuid "3eb86e88-1505-41a1-b228-a7978d6465a6")
 	)
 	(junction
-		(at 85.09 73.66)
+		(at 85.09 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "42c59954-1a76-4bb2-bb9c-e66333e4b3a2")
@@ -6090,12 +5932,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "522b9fdd-afef-40fd-bcdd-615e1b8194a1")
-	)
-	(junction
-		(at 60.96 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "537b700f-c390-4260-bde4-c5aea4f2496c")
 	)
 	(junction
 		(at 217.17 48.26)
@@ -6346,16 +6182,8 @@
 		(uuid "12c17e09-f4bb-4dc7-9e5c-1b246777830c")
 	)
 	(no_connect
-		(at 76.2 63.5)
-		(uuid "248816e2-8711-4446-901e-97f97d064ac7")
-	)
-	(no_connect
 		(at 373.38 168.91)
 		(uuid "2bbf9947-4c8d-456a-b69f-ad901ca94f05")
-	)
-	(no_connect
-		(at 76.2 66.04)
-		(uuid "5c5679b8-9358-4947-8f99-24466d6146e4")
 	)
 	(no_connect
 		(at 209.55 81.28)
@@ -6549,7 +6377,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 72.39) (xy 83.82 72.39)
+			(xy 85.09 69.85) (xy 83.82 69.85)
 		)
 		(stroke
 			(width 0)
@@ -6729,6 +6557,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 82.55) (xy 60.96 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19cc4e79-9e5f-4f4f-ab68-20c403a9b52f")
+	)
+	(wire
+		(pts
 			(xy 201.93 190.5) (xy 201.93 196.85)
 		)
 		(stroke
@@ -6789,16 +6627,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 72.39) (xy 78.74 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "208cabdf-5ee9-4d8f-b255-64a150788c9c")
-	)
-	(wire
-		(pts
 			(xy 114.3 234.95) (xy 116.84 234.95)
 		)
 		(stroke
@@ -6839,23 +6667,13 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 73.66) (xy 87.63 73.66)
+			(xy 85.09 71.12) (xy 87.63 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "2aaed527-cba7-45b0-814d-bc24584f5fbd")
-	)
-	(wire
-		(pts
-			(xy 60.96 83.82) (xy 63.5 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2ccf6552-1f58-4383-954c-35a716c96073")
 	)
 	(wire
 		(pts
@@ -6876,16 +6694,6 @@
 			(type default)
 		)
 		(uuid "2d4b5a3d-da9b-44d2-a4de-46dee5cb637f")
-	)
-	(wire
-		(pts
-			(xy 76.2 74.93) (xy 78.74 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2dab99ec-1fe5-4df5-b849-60e79b99b344")
 	)
 	(wire
 		(pts
@@ -7429,7 +7237,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 72.39) (xy 85.09 73.66)
+			(xy 85.09 69.85) (xy 85.09 71.12)
 		)
 		(stroke
 			(width 0)
@@ -7506,6 +7314,16 @@
 			(type default)
 		)
 		(uuid "5e7135b3-817b-4dd1-ac1c-361684753e76")
+	)
+	(wire
+		(pts
+			(xy 60.96 83.82) (xy 63.5 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60b2c2ce-8844-487b-ae19-19fd4ba4c15e")
 	)
 	(wire
 		(pts
@@ -7659,7 +7477,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 73.66) (xy 85.09 74.93)
+			(xy 85.09 71.12) (xy 85.09 72.39)
 		)
 		(stroke
 			(width 0)
@@ -7716,6 +7534,16 @@
 			(type default)
 		)
 		(uuid "6e9b190e-0158-41d8-b38d-c96f525299a1")
+	)
+	(wire
+		(pts
+			(xy 76.2 72.39) (xy 78.74 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ed63c91-ce43-4079-a27e-72fb7c109e05")
 	)
 	(wire
 		(pts
@@ -7889,7 +7717,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 74.93) (xy 83.82 74.93)
+			(xy 85.09 72.39) (xy 83.82 72.39)
 		)
 		(stroke
 			(width 0)
@@ -8096,6 +7924,16 @@
 			(type default)
 		)
 		(uuid "917fe82a-bb74-4508-994f-5d424b5edee4")
+	)
+	(wire
+		(pts
+			(xy 76.2 54.61) (xy 76.2 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92943996-0475-4d48-9895-a9a0e5e0b34b")
 	)
 	(wire
 		(pts
@@ -8406,6 +8244,16 @@
 			(type default)
 		)
 		(uuid "a485f474-dfed-4fe4-8512-ea805d75ea4c")
+	)
+	(wire
+		(pts
+			(xy 76.2 69.85) (xy 78.74 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5060640-db04-4dd4-a64e-93621a2942cf")
 	)
 	(wire
 		(pts
@@ -9076,6 +8924,16 @@
 			(type default)
 		)
 		(uuid "db92019c-b86e-4430-88c2-3f2dde3772f8")
+	)
+	(wire
+		(pts
+			(xy 53.34 82.55) (xy 53.34 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc7fa1f7-372a-444b-8cc7-1a273fdd8032")
 	)
 	(wire
 		(pts
@@ -10007,7 +9865,7 @@
 				)
 			)
 		)
-		(property "FullValue" "PAM8302AAD"
+		(property "Manufacturing Part No" "PAM8302AADCR"
 			(at 349.25 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -10072,7 +9930,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2k"
+		(property "Value" "4.7k"
 			(at 132.08 201.168 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10117,6 +9975,17 @@
 		)
 		(property "PROD_ID" "RES-07856"
 			(at 130.81 206.248 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturing Part No" "RC0603JR-134K7L"
+			(at 130.81 199.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10216,6 +10085,17 @@
 				)
 			)
 		)
+		(property "Manufacturing Part No" "RC0603JR-134K7L"
+			(at 334.01 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "771f5872-d768-46d6-8cd5-9e039ae6e323")
 		)
@@ -10286,6 +10166,17 @@
 		)
 		(property "Description" "4-channel I2C-bus multiplexer with interrupt logic, TSSOP-20"
 			(at 132.08 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturing Part No" "PCA9544APWR"
+			(at 132.08 166.37 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10439,6 +10330,17 @@
 				)
 			)
 		)
+		(property "Manufacturing Part No" "RC0603JR-134K7L"
+			(at 209.55 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9fc6faec-850d-44cd-96a0-b9810aef1749")
 		)
@@ -10461,7 +10363,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -10698,6 +10600,17 @@
 				)
 			)
 		)
+		(property "Manufacturing Part No" "RC0603JR-134K7L"
+			(at 219.71 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "cd5778eb-a327-4a36-978f-9d8b5ea3fbb4")
 		)
@@ -10777,7 +10690,7 @@
 				)
 			)
 		)
-		(property "FullValue" "CAP1206-x-SL"
+		(property "Manufacturing Part No" "CAP1206-1-SL"
 			(at 207.01 212.09 90)
 			(hide yes)
 			(show_name no)
@@ -11008,6 +10921,17 @@
 				(justify left)
 			)
 		)
+		(property "Manufacturing Part No" "CL10A105KO8NNNC"
+			(at 314.96 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9f2c25ce-352d-43d8-b178-a3f5ddfa5aaa")
 		)
@@ -11077,6 +11001,17 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 222.25 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturing Part No" "PTS636SK25SMTRLFS"
 			(at 222.25 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -11182,7 +11117,7 @@
 	)
 	(symbol
 		(lib_id "PCM_SparkFun-Resistor:5.1k_0603")
-		(at 81.28 72.39 0)
+		(at 81.28 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11192,7 +11127,7 @@
 		(dnp no)
 		(uuid "272acda6-986b-4b85-a4f0-dc5cad3701bd")
 		(property "Reference" "R10"
-			(at 81.28 67.31 0)
+			(at 81.28 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11202,7 +11137,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 81.28 69.85 0)
+			(at 81.28 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11212,7 +11147,7 @@
 			)
 		)
 		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
-			(at 81.28 76.708 0)
+			(at 81.28 74.168 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11223,7 +11158,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 81.28 81.28 0)
+			(at 81.28 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11234,7 +11169,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 81.28 83.82 0)
+			(at 81.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11245,7 +11180,18 @@
 			)
 		)
 		(property "PROD_ID" "RES-12083"
-			(at 81.28 78.994 0)
+			(at 81.28 76.454 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturing Part No" "MCWR06X5101FTL"
+			(at 81.28 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11272,7 +11218,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 87.63 73.66 0)
+		(at 87.63 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11282,7 +11228,7 @@
 		(dnp no)
 		(uuid "2a34e8db-8a13-4845-ae08-df4fca426b60")
 		(property "Reference" "#PWR035"
-			(at 87.63 80.01 0)
+			(at 87.63 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11293,7 +11239,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 87.63 77.724 0)
+			(at 87.63 75.184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11303,7 +11249,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 87.63 73.66 0)
+			(at 87.63 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11314,7 +11260,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 87.63 73.66 0)
+			(at 87.63 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11325,7 +11271,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 87.63 73.66 0)
+			(at 87.63 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11446,6 +11392,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(property "Manufacturing Part No" "CL10A106KP8NNNC"
+			(at 335.28 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -11797,6 +11754,17 @@
 				(justify left)
 			)
 		)
+		(property "Manufacturing Part No" "CL10A105KO8NNNC"
+			(at 52.07 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8179400a-9fa6-4ec4-b948-3f274abf58a9")
 		)
@@ -11896,7 +11864,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -12087,6 +12055,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(property "Manufacturing Part No" "CL10B104KB8NNNC"
+			(at 46.99 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -12568,6 +12547,17 @@
 				)
 			)
 		)
+		(property "Manufacturing Part No" "CR0603-FX-1001ELF"
+			(at 243.84 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0650ae51-13dd-40da-b2fb-0496ac8fd6df")
 		)
@@ -12667,7 +12657,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -12816,7 +12806,7 @@
 				)
 			)
 		)
-		(property "FullValue" "CAP1206-x-SL"
+		(property "Manufacturing Part No" "CAP1206-1-SL"
 			(at 142.24 233.68 90)
 			(hide yes)
 			(show_name no)
@@ -12933,6 +12923,17 @@
 				)
 			)
 		)
+		(property "Manufacturing Part No" "PTS636SK25SMTRLFS"
+			(at 222.25 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "29533414-db01-4c77-8ccd-5920e6b28423")
 		)
@@ -12969,7 +12970,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2k"
+		(property "Value" "4.7k"
 			(at 132.08 211.582 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13023,6 +13024,17 @@
 				)
 			)
 		)
+		(property "Manufacturing Part No" "RC0603JR-134K7L"
+			(at 130.81 209.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6236c0f4-705a-49eb-922c-b3759e99154b")
 		)
@@ -13040,7 +13052,7 @@
 	)
 	(symbol
 		(lib_id "PCM_SparkFun-Resistor:5.1k_0603")
-		(at 81.28 74.93 0)
+		(at 81.28 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13050,7 +13062,7 @@
 		(dnp no)
 		(uuid "5d2ee523-b88e-4187-a7f3-605ccbc5691e")
 		(property "Reference" "R11"
-			(at 81.534 77.47 0)
+			(at 81.534 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13060,7 +13072,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 81.534 80.01 0)
+			(at 81.534 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13070,7 +13082,7 @@
 			)
 		)
 		(property "Footprint" "PCM_SparkFun-Resistor:R_0603_1608Metric"
-			(at 81.28 79.248 0)
+			(at 81.28 76.708 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13081,7 +13093,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/20035/dcrcwe3.pdf"
-			(at 81.28 83.82 0)
+			(at 81.28 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13092,7 +13104,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 81.28 86.36 0)
+			(at 81.28 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13103,7 +13115,18 @@
 			)
 		)
 		(property "PROD_ID" "RES-12083"
-			(at 81.28 81.534 0)
+			(at 81.28 78.994 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturing Part No" "MCWR06X5101FTL"
+			(at 81.28 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13273,7 +13296,7 @@
 				)
 			)
 		)
-		(property "FullValue" "STM32C011F6P6"
+		(property "Manufacturing Part No" "STM32C011F6P6"
 			(at 191.77 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -13536,6 +13559,17 @@
 				(justify left)
 			)
 		)
+		(property "Manufacturing Part No" "CL10A105KO8NNNC"
+			(at 161.29 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1bd73602-6ba0-4486-9638-0eefac7dd0be")
 		)
@@ -13703,6 +13737,17 @@
 				)
 			)
 		)
+		(property "Manufacturing Part No" "RC0603JR-134K7L"
+			(at 222.25 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "538da66b-0e13-4a63-807b-515b2dc5fa43")
 		)
@@ -13724,7 +13769,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -13911,6 +13956,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(property "Manufacturing Part No" "CL10B104KB8NNNC"
+			(at 168.91 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -14146,7 +14202,7 @@
 				)
 			)
 		)
-		(property "FullValue" "MCP4725xxx-xCH"
+		(property "Manufacturing Part No" "MCP4725A2T-E/CH"
 			(at 302.26 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -14285,6 +14341,17 @@
 				(justify left)
 			)
 		)
+		(property "Manufacturing Part No" "CL10A106KP8NNNC"
+			(at 173.99 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3e716bf7-8630-43b5-b093-ba6cd8f78009")
 		)
@@ -14401,6 +14468,17 @@
 				(justify left)
 			)
 		)
+		(property "Manufacturing Part No" "CL10B104KB8NNNC"
+			(at 179.07 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9475f585-4f31-45e0-9b43-9a4c6b2e5747")
 		)
@@ -14482,6 +14560,17 @@
 		)
 		(property "PROD_ID" "RES-07856"
 			(at 260.858 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturing Part No" "CR0603-FX-1001ELF"
+			(at 254 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14762,6 +14851,17 @@
 				(justify left)
 			)
 		)
+		(property "Manufacturing Part No" "TMCJ0J106MTRF"
+			(at 88.9 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "46d9a56e-ce81-4c43-a7c6-06a7c2acf507")
 		)
@@ -14849,6 +14949,112 @@
 			(project "sinthinator"
 				(path "/64a5e531-3d7a-4ff8-86a8-ca74cfe0739b"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:USB_C_Receptacle_PowerOnly_6P")
+		(at 60.96 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8b0c78f6-8fd6-4390-84bb-e285af0b09bc")
+		(property "Reference" "J4"
+			(at 60.96 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "USB_C_Receptacle_PowerOnly_6P"
+			(at 60.96 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-17"
+			(at 64.77 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+			(at 60.96 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "USB Power-Only 6P Type-C Receptacle connector"
+			(at 60.96 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturing Part No" "UJC-HP2-3-SMT-TR"
+			(at 60.96 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "B12"
+			(uuid "e5977325-3d99-4acc-9359-ef8e4fc49251")
+		)
+		(pin "A9"
+			(uuid "7b990760-0664-47b4-b260-69c4f0700af1")
+		)
+		(pin "A12"
+			(uuid "60e8b1b0-7549-4766-a3d7-3cdaaccf8261")
+		)
+		(pin "B9"
+			(uuid "ad31e8fc-5850-4a2a-9f68-8fa2bb6bed00")
+		)
+		(pin "B5"
+			(uuid "663a302b-ba23-4a05-870a-04bce83f756d")
+		)
+		(pin "A5"
+			(uuid "1880073d-d0e9-4305-8502-171d2fb98cd5")
+		)
+		(pin "SH"
+			(uuid "9a076b74-804b-4c0b-86dc-09a4ada6249b")
+		)
+		(instances
+			(project "sinthinator"
+				(path "/64a5e531-3d7a-4ff8-86a8-ca74cfe0739b"
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -14955,6 +15161,17 @@
 				(justify left)
 			)
 		)
+		(property "Manufacturing Part No" "CL10B104KB8NNNC"
+			(at 181.61 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fc35cdf9-cb64-4bbb-b59e-4d4f16eeb7d8")
 		)
@@ -15036,6 +15253,17 @@
 		)
 		(property "PROD_ID" "RES-07856"
 			(at 186.182 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturing Part No" "RC0603JR-134K7L"
+			(at 193.04 182.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15239,6 +15467,17 @@
 				(justify left)
 			)
 		)
+		(property "Manufacturing Part No" "CL10B104KB8NNNC"
+			(at 114.3 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7d92fac2-244b-4b60-96c5-2d63231f89d6")
 		)
@@ -15353,6 +15592,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(property "Manufacturing Part No" "CL10A105KO8NNNC"
+			(at 184.15 208.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -15548,6 +15798,17 @@
 				(justify left)
 			)
 		)
+		(property "Manufacturing Part No" "TMCJ0J106MTRF"
+			(at 114.3 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f056588c-3aae-43a8-a591-f4853f2e2d40")
 		)
@@ -15716,6 +15977,17 @@
 				)
 			)
 		)
+		(property "Manufacturing Part No" "RC0603JR-134K7L"
+			(at 86.36 182.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "71e652e1-6e5a-41e1-900c-dec8978e52b6")
 		)
@@ -15814,7 +16086,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -16108,7 +16380,7 @@
 				)
 			)
 		)
-		(property "FullValue" "CAP1206-x-SL"
+		(property "Manufacturing Part No" "CAP1206-1-SL"
 			(at 76.2 212.09 90)
 			(hide yes)
 			(show_name no)
@@ -16459,6 +16731,17 @@
 				)
 			)
 		)
+		(property "Manufacturing Part No" "AMS1117-3.3 SOT-223"
+			(at 101.6 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "88dac170-5e7d-4b65-9944-3027d9ddc277")
 		)
@@ -16652,6 +16935,17 @@
 				)
 			)
 		)
+		(property "Manufacturing Part No" "TC33X-2-303E"
+			(at 369.57 168.91 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9946e4eb-ab33-4522-9588-e8971e553d69")
 		)
@@ -16745,6 +17039,17 @@
 				)
 			)
 		)
+		(property "Manufacturing Part No" "RC0603JR-134K7L"
+			(at 96.52 182.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a7f660a3-e903-472e-998d-568fc7c7bbf9")
 		)
@@ -16814,6 +17119,17 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 222.25 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturing Part No" "PTS636SK25SMTRLFS"
 			(at 222.25 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -16905,6 +17221,17 @@
 		)
 		(property "PROD_ID" "RES-07856"
 			(at 84.582 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturing Part No" "RC0603JR-134K7L"
+			(at 91.44 182.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17105,7 +17432,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2k"
+		(property "Value" "4.7k"
 			(at 132.08 206.502 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17150,6 +17477,17 @@
 		)
 		(property "PROD_ID" "RES-07856"
 			(at 130.81 211.328 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturing Part No" "RC0603JR-134K7L"
+			(at 130.81 204.47 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17327,6 +17665,17 @@
 				)
 			)
 		)
+		(property "Manufacturing Part No" "RC0603JR-134K7L"
+			(at 198.12 182.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "482b22aa-fffe-49c4-8f8a-fe7426e4727f")
 		)
@@ -17443,6 +17792,17 @@
 				(justify left)
 			)
 		)
+		(property "Manufacturing Part No" "CL10A105KO8NNNC"
+			(at 340.36 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "65b808dc-7e82-4220-8d9b-1ec12a376e50")
 		)
@@ -17453,133 +17813,6 @@
 			(project "sinthinator"
 				(path "/64a5e531-3d7a-4ff8-86a8-ca74cfe0739b"
 					(reference "C6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_SparkFun-Connector:USB_C_Receptacle")
-		(at 60.96 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e3f7e2cf-482b-47d1-bedd-4e8eece542de")
-		(property "Reference" "J2"
-			(at 60.96 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "USB-C"
-			(at 60.96 49.53 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_SparkFun-Connector:USB-C_16"
-			(at 60.96 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
-			(at 60.96 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "USB 2.0-only Type-C Receptacle connector"
-			(at 60.96 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "CONN-14122"
-			(at 62.23 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "B8"
-			(uuid "44887aad-eb48-4f1a-be40-801df253b150")
-		)
-		(pin "A5"
-			(uuid "3b670f28-689a-4df5-9c6f-430a9451247a")
-		)
-		(pin "B6"
-			(uuid "6668885f-1a8a-4cb8-b742-bfa68b28814f")
-		)
-		(pin "B7"
-			(uuid "24d8f137-4870-4c27-bbb6-c2c1687088dc")
-		)
-		(pin "NC1"
-			(uuid "7d3917af-8bd4-4f1c-ae3a-785c34dddb8f")
-		)
-		(pin "VBUS"
-			(uuid "25a8b541-fb4e-41b5-95b5-a60d04dcbc18")
-		)
-		(pin "A8"
-			(uuid "e32e9137-330c-4715-b74b-4be733c3aa3b")
-		)
-		(pin "NC2"
-			(uuid "c61c9ab8-9806-4838-a7a5-4c8a7402d662")
-		)
-		(pin "S"
-			(uuid "96c59552-4771-41c7-a40b-7b3344884680")
-		)
-		(pin "GND"
-			(uuid "c8beb4ca-9bea-4468-ae4b-90983356ff4c")
-		)
-		(pin "A6"
-			(uuid "07974598-7642-4ae3-8669-637a1424c21f")
-		)
-		(pin "NC3"
-			(uuid "34b743c3-b03a-49c7-9ce4-326a6fbe9a93")
-		)
-		(pin "A7"
-			(uuid "31e5c017-3f11-4231-abe4-8df98b41b885")
-		)
-		(pin "B5"
-			(uuid "76218536-02e1-4e8b-8edd-a71e952155bb")
-		)
-		(instances
-			(project "sinthinator"
-				(path "/64a5e531-3d7a-4ff8-86a8-ca74cfe0739b"
-					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -17893,6 +18126,17 @@
 				)
 			)
 		)
+		(property "Manufacturing Part No" "CR0603-FX-1001ELF"
+			(at 233.68 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "05c4d145-0dee-46c1-a6be-6617c9d90e24")
 		)
@@ -17974,6 +18218,17 @@
 		)
 		(property "PROD_ID" "RES-07856"
 			(at 181.102 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturing Part No" "RC0603JR-134K7L"
+			(at 187.96 182.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18099,6 +18354,17 @@
 				(justify left)
 			)
 		)
+		(property "Manufacturing Part No" "CL10A106KP8NNNC"
+			(at 309.88 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f3971688-32cd-4bd7-a95d-aafef329fc32")
 		)
@@ -18215,6 +18481,17 @@
 				(justify left)
 			)
 		)
+		(property "Manufacturing Part No" "CL10A105KO8NNNC"
+			(at 119.38 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e7be6564-7213-4bfa-b85f-3ad8f4c6116a")
 		)
@@ -18314,7 +18591,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
