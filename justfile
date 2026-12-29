@@ -6,6 +6,9 @@ HWDIR := "hardware"
 HWOUTDIR := "hardware/output"
 KICAD_CLI := "kicad-cli"
 
+# mod firmware
+# alias fw := firmware::build
+
 hw:
   kicad "{{HWDIR}}/sinthinator.kicad_pro"
 

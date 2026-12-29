@@ -1,0 +1,46 @@
+{
+  "nodes": {
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1779560665,
+        "narHash": "sha256-tpyBcxPpcQb8ukyNF7DoCwfSY3VPsxHoYwj00Cayv5o=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "64c08a7ca051951c8eae34e3e3cb1e202fe36786",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "nixpkgs": "nixpkgs",
+        "stm32cubec0-source": "stm32cubec0-source"
+      }
+    },
+    "stm32cubec0-source": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1778852558,
+        "narHash": "sha256-aK1PFYrWC67kdAlA+KYUVJyfRtVNax06K5/mELKveNk=",
+        "ref": "refs/heads/main",
+        "rev": "c1fa717fc081a32fa4387db4a172a47da9540de1",
+        "revCount": 35,
+        "submodules": true,
+        "type": "git",
+        "url": "https://github.com/STMicroelectronics/STM32CubeC0"
+      },
+      "original": {
+        "submodules": true,
+        "type": "git",
+        "url": "https://github.com/STMicroelectronics/STM32CubeC0"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
